@@ -10,13 +10,27 @@ The project explores how multiple accounts, proxy connections, and automated rep
 - Automated reporting
 - Reporting activity tracking
 
-## Showcase
+Showcase
 
-### Interface Preview
-![Tool Interface]([https://i.ibb.co/fY7bmZhg/image-2026-12-10-011535446.png](https://i.ibb.co/fY7bmZhg/image-2026-12-10-011535446.png)
+Interface Preview
 
-### Demo Video
-[Watch the demo](YOUR_VIDEO_LINK)
+https://i.ibb.co/fY7bmZhg/image-2026-12-10-011535446.png
+
+Demo Video
+
+Coming Soon.
+
+A full video demonstration of ROBGRAM will be published soon.
+
+Project Status
+
+Currently under development. More updates coming soon.
+
+Contact
+
+Want to know more, share an idea, or discuss the project?
+
+Feel free to contact me:
 
 ## Project Status
 
